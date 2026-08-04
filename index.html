@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RepCam</title>
+<style>
+  :root { --bg:#ffffff; --txt:#1a1d23; --muted:#5b6472; --accent:#4f46e5; --line:#e7e9ee; --card:#f6f7f9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#15171c; --txt:#e7e9ee; --muted:#9aa2b0; --accent:#8b8bf5; --line:#2a2e37; --card:#1e2128; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--txt); line-height:1.6; }
+  .wrap { max-width:560px; margin:0 auto; padding:80px 22px; text-align:center; }
+  h1 { font-size:40px; letter-spacing:1px; margin:14px 0 6px; }
+  .tag { color:var(--muted); font-size:17px; margin-bottom:40px; }
+  .links { display:flex; flex-direction:column; gap:12px; }
+  a.btn { display:block; text-decoration:none; color:var(--txt); background:var(--card); border:1px solid var(--line);
+          border-radius:14px; padding:16px; font-size:16px; font-weight:600; }
+  a.btn:hover { border-color:var(--accent); }
+  .brand { font-size:44px; }
+  .foot { color:var(--muted); font-size:13px; margin-top:44px; }
+  a.mail { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">🏋️</div>
+  <h1>RepCam</h1>
+  <div class="tag">Compte tes pompes en direct grâce à la caméra.</div>
+
+  <div class="links">
+    <a class="btn" href="assistance.html">🛟 Assistance</a>
+    <a class="btn" href="politique-confidentialite.html">🔒 Politique de confidentialité</a>
+    <a class="btn" href="conditions-utilisation.html">📄 Conditions d'utilisation</a>
+  </div>
+
+  <div class="foot">
+    Contact : <a class="mail" href="mailto:repcam.app@gmail.com">repcam.app@gmail.com</a><br>
+    © 2026 Adrien Trouillez
+  </div>
+</div>
+</body>
+</html>
